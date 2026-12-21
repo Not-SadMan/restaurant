@@ -5,3 +5,4 @@ Menu 2026
 3.Murgi : 300
 4.Goru : 500
 5. Chagol : 600
+6. Sadman : 10
